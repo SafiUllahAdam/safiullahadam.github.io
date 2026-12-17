@@ -29,6 +29,11 @@
   h2 { font-size:22px; border-bottom:1px solid var(--line); padding-bottom:6px; margin:38px 0 14px; }
   p { margin:0 0 12px; }
   ul.plain { padding-left:20px; } ul.plain li { margin:6px 0; }
+  .entry { margin:0 0 16px; }
+  .entry .top { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+  .entry .top b { font-weight:700; } .entry .top span { color:var(--muted); font-size:14.5px; white-space:nowrap; }
+  .entry .org { color:var(--muted); font-style:italic; }
+  .entry p { margin:4px 0 0; }
   table { width:100%; border-collapse:collapse; font-size:14.5px; margin:6px 0 4px; }
   th, td { border:1px solid var(--line); padding:9px 11px; text-align:left; vertical-align:top; }
   th { background:var(--soft); font-weight:700; }
@@ -61,7 +66,6 @@
       <li><span>✉</span><a href="mailto:muhammadsafi2299@gmail.com">Email</a></li>
       <li><span>in</span><a href="https://www.linkedin.com/in/safi-ullah-adam/">LinkedIn</a></li>
       <li><span>⌥</span><a href="https://github.com/SafiUllahAdam">GitHub</a></li>
-      <li><span>⌂</span><a href="https://safiullahadam.github.io/">Main website</a></li>
     </ul>
   </aside>
 
@@ -75,18 +79,38 @@
       <li><b>Master's degree:</b> MSc (M2) Data and Intelligence for Smart Systems</li>
       <li><b>Discipline:</b> Artificial intelligence and data science</li>
       <li><b>University:</b> Université Claude Bernard Lyon 1, France (Sep 2025 – Nov 2026), grade 14.66/20, ranked 5/25 for the internship thesis</li>
-      <li><b>Thesis title:</b> Characterization-Guided Structural Graph Augmentation for GNNs (LIRIS Laboratory, supervised by <a href="https://perso.liris.cnrs.fr/hamida.seba/">Prof. Hamida Seba</a> and <a href="https://perso.liris.cnrs.fr/angela.bonifati/index.shtml">Prof. Angela Bonifati</a> (academic tutor))</li>
+      <li><b>Thesis title:</b> Characterization-Guided Structural Graph Augmentation for Graph Neural Networks (LIRIS Laboratory, supervised by <a href="https://perso.liris.cnrs.fr/hamida.seba/">Prof. Hamida Seba</a> and <a href="https://perso.liris.cnrs.fr/angela.bonifati/index.shtml">Prof. Angela Bonifati</a> (academic tutor))</li>
       <li><b>Earliest possible starting date:</b> Available immediately, as soon as required</li>
     </ul>
 
     <h2>Motivation</h2>
-    <p>In August 2025 I checked the grid capacity and transformer limits of a building in China before my company bought EV chargers. The building had limits and people with different needs, but nothing helped them agree on how its energy should be used. Since then I see buildings as places full of small decisions that nobody coordinates.</p>
-    <p>My work fits the core of this project. I build graph neural networks for incomplete graphs, LLM agents that correct themselves and keep a memory, and models that run on real hardware. In this PhD I want to model the building as a graph linked to a semantic knowledge graph, let specialised agents propose actions with clear reasons, and study when an agent should ask a person instead of acting alone. I am ready to learn what I have not done yet, like reinforcement learning and building simulation.</p>
+    <p>I grew up around civil engineering. My father and my elder brother are both civil engineers, and I have listened to their discussions about sites, structures and design problems all my life. Hearing them, I always felt that AI had barely reached their daily work, and I wanted to bring my own field into theirs.</p>
+    <p>I saw the gap myself in August 2025. As project manager at Charginity, an EV charging company, I travelled to China to evaluate charger manufacturers and choose a supplier. Part of that job was checking whether a site's grid connection and transformer could carry the chargers we wanted. I learned that a charger never runs alone: it shares the building's power with heating, cooling and lighting. Since then I see buildings as places full of small decisions that nobody coordinates.</p>
+    <p>My work fits the core of this project. I build graph neural networks for incomplete graphs, LLM agents that correct themselves and keep a memory, and models that run on real hardware. In this PhD I want to model the building as a graph linked to a semantic knowledge graph, let specialised agents propose actions with clear reasons, and study when an agent should ask a person instead of acting alone. I am ready to learn what I have not done yet, like building simulation.</p>
+
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="top"><b>MSc (M2) Data and Intelligence for Smart Systems</b><span>Sep 2025 – Nov 2026</span></div>
+      <div class="org">Université Claude Bernard Lyon 1, France</div>
+      <p>Grade 14.66/20, ranked 5/25 for the internship thesis. Thesis: Characterization-Guided Structural Graph Augmentation for Graph Neural Networks (LIRIS Laboratory).</p>
+    </div>
+    <div class="entry">
+      <div class="top"><b>BSc Computer Engineering</b><span>Oct 2020 – Oct 2024</span></div>
+      <div class="org">National University of Technology (NUTECH), Islamabad, Pakistan</div>
+      <p>Competitive research funding for the final-year project on driver fatigue detection, selected among the Top 15 National AI Projects and featured on national television.</p>
+    </div>
+
+    <h2>Research interests</h2>
+    <ul class="plain">
+      <li>Agentic AI, large language models and multi-agent systems</li>
+      <li>Graph neural networks and graph representation learning</li>
+      <li>Knowledge graphs and retrieval-augmented generation</li>
+    </ul>
 
     <h2>Publications</h2>
     <ul class="plain">
-      <li>More Edges, Better Links? Deciding Whether and Which Edges to Add for GNN Link Prediction.<br><i>Submitted to the ACM Web Conference (WWW) 2027.</i></li>
-      <li>SafePose-Edge: A Unified Pose-Driven Framework for Real-Time Driver Monitoring and Worker Safety Monitoring on Low-Cost Edge Hardware.<br><i>Submitted to IEEE SAS 2027.</i></li>
+      <li>More Edges, Better Links? Deciding Whether and Which Edges to Add for GNN Link Prediction.<br><i>Submitted to the ACM Web Conference (WWW) 2027.</i> <a href="https://openreview.net/forum?id=xShdWhKm1Q#discussion">Details</a></li>
+      <li>SafePose-Edge: A Unified Pose-Driven Framework for Real-Time Driver Monitoring and Worker Safety Monitoring on Low-Cost Edge Hardware.<br><i>Submitted to IEEE SAS 2027.</i> <a href="https://drive.google.com/file/d/1C11txtjxqiewfFxYVfCnXID1DwM-FH7Z/view?usp=sharing">Details</a></li>
     </ul>
 
     <h2>Technical skills</h2>
@@ -118,7 +142,6 @@
         <tr><td>Hardware-software integration (advantage)</td><td>Integrated an OAK-D stereo camera with a Jetson Nano for real-time pose estimation at 20 FPS with 96%+ alert accuracy.</td><td><a href="https://github.com/SafiUllahAdam/human_pose_estimation">Repository</a></td></tr>
         <tr><td>Interest in energy and the built environment</td><td>As project manager at Charginity, I assessed grid capacity and transformer requirements for EV chargers on-site in China (Aug 2025).</td><td class="na">Project slides on request</td></tr>
         <tr><td>International, interdisciplinary teamwork and English</td><td>Research intern in an international lab (LIRIS), contributed to a shared multi-model framework. English C1; thesis presented on national television.</td><td><a href="https://github.com/SafiUllahAdam/CLADBench_02_main">Repository</a></td></tr>
-        <tr><td>Reinforcement learning</td><td>No prior project experience. I plan to learn it early in the PhD through courses and the HBC agents themselves.</td><td class="na">Not yet</td></tr>
         <tr><td>Physics-based simulation and building data</td><td>No prior experience. I would start with building energy simulation tools and the project's living lab data.</td><td class="na">Not yet</td></tr>
       </tbody>
     </table>
